@@ -5,3 +5,11 @@ mobile/android/build/
 # n8n workflow — never commit the original export (contains phone number ID,
 # Supabase project ref, webhook IDs). Only the sanitized file is safe to share.
 n8n/My workflow.json
+
+# Dependencies (install with npm install)
+node_modules/
+
+# Local env files. Keep real values out of git; see desktop/.env.example
+.env
+.env.*
+!.env.example
